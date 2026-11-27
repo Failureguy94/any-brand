@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Any Brand: a white-label receipt that survives any brand</title>
+<meta name="description" content="One receipt template, any customer's brand colour, logo and language. Proven against 1,000 generated brands with Hyper Elements.">
+<meta property="og:title" content="Any Brand">
+<meta property="og:description" content="A white-label receipt template that survives any customer's brand. Naive white-label fails 60.4% of 1,000 brands. Any Brand fails 0.">
+<meta property="og:image" content="/contact-sheet.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%236d28d9'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23ffd400'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #fafafa; --card: #ffffff; --fg: #101828; --muted: #475467; --line: #e4e7ec;
+    --ok: #067647; --ok-bg: #ecfdf3; --bad: #b42318; --bad-bg: #fef3f2; --accent: #5b21b6;
+    --brand: #ffd400;
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", "Noto Sans", Arial, sans-serif;
+    color: var(--fg); background: var(--bg);
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; line-height: 1.55; }
+  a { color: var(--accent); }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+  header.hero { padding: 56px 0 32px; border-bottom: 1px solid var(--line); background:
+    radial-gradient(1200px 300px at 10% -10%, color-mix(in srgb, var(--brand) 22%, transparent), transparent), var(--card); }
+  .eyebrow { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 700; margin: 0 0 8px; }
+  h1 { font-size: clamp(32px, 5vw, 52px); line-height: 1.08; margin: 0 0 14px; letter-spacing: -0.02em; }
+  .lede { font-size: 19px; color: var(--muted); max-width: 760px; margin: 0 0 24px; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; max-width: 820px; }
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+  .stat b { display: block; font-size: 30px; line-height: 1.1; }
+  .stat span { color: var(--muted); font-size: 14px; }
+  .stat.bad b { color: var(--bad); } .stat.ok b { color: var(--ok); }
+  .links { margin-top: 22px; display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border-radius: 8px; font-weight: 600; text-decoration: none; border: 1px solid var(--line); background: var(--card); color: var(--fg); cursor: pointer; font: inherit; font-weight: 600; }
+  .btn.primary { background: var(--fg); color: #fff; border-color: var(--fg); }
+  section { padding: 44px 0; border-bottom: 1px solid var(--line); }
+  h2 { font-size: 28px; margin: 0 0 6px; letter-spacing: -0.01em; }
+  .sub { color: var(--muted); margin: 0 0 24px; max-width: 760px; }
+  .play { display: grid; grid-template-columns: 360px 1fr; gap: 24px; align-items: start; }
+  @media (max-width: 900px) { .play { grid-template-columns: 1fr; } }
+  .panel { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+  .panel + .panel { margin-top: 16px; }
+  .panel h3 { margin: 0 0 12px; font-size: 16px; }
+  label { display: block; font-size: 13px; font-weight: 700; color: var(--muted); margin: 12px 0 6px; }
+  input[type=text], select { width: 100%; padding: 9px 10px; border: 1px solid #d0d5dd; border-radius: 8px; font: inherit; background: #fff; color: var(--fg); }
+  .colorrow { display: flex; gap: 8px; }
+  .colorrow input[type=color] { width: 46px; height: 40px; padding: 2px; border: 1px solid #d0d5dd; border-radius: 8px; background: #fff; }
+  #presets { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .preset { width: 26px; height: 26px; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 0 1px #d0d5dd; cursor: pointer; }
+  #surprise { width: 100%; justify-content: center; margin-top: 16px; }
+  .verdict { margin: 0 0 10px; padding: 8px 10px; border-radius: 8px; font-weight: 700; font-size: 14px; }
+  .verdict.ok { color: var(--ok); background: var(--ok-bg); } .verdict.bad { color: var(--bad); background: var(--bad-bg); }
+  .diags { margin: 0 0 10px; padding-left: 18px; font-size: 13px; color: var(--bad); }
+  .diags code { font-size: 12px; background: var(--bad-bg); padding: 1px 4px; border-radius: 4px; }
+  .pairs { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+  .pair { display: grid; grid-template-columns: 40px 1fr auto; grid-template-areas: "chip label ratio" "chip verdict verdict"; column-gap: 10px; align-items: center; font-size: 14px; }
+  .chip { grid-area: chip; width: 40px; height: 34px; border-radius: 6px; display: grid; place-items: center; font-weight: 700; border: 1px solid; }
+  .pair-label { grid-area: label; } .pair-ratio { grid-area: ratio; font-variant-numeric: tabular-nums; font-weight: 700; }
+  .pair-verdict { grid-area: verdict; font-size: 12px; } .pair.ok .pair-verdict { color: var(--ok); } .pair.bad .pair-verdict { color: var(--bad); }
+  .viewer { background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+  .bar { display: flex; gap: 8px; align-items: center; padding: 10px 12px; border-bottom: 1px solid var(--line); flex-wrap: wrap; font-size: 14px; }
+  .bar .spacer { flex: 1; }
+  .bar button[aria-pressed=true] { background: var(--fg); color: #fff; border-color: var(--fg); }
+  .bar .btn { padding: 6px 12px; font-size: 14px; }
+  .stage { background: #eef0f3; display: flex; justify-content: center; padding: 16px; overflow: auto; }
+  #frame { width: 640px; max-width: 100%; height: 1100px; border: 0; background: #fff; border-radius: 8px; box-shadow: 0 1px 3px #0002; transition: width .2s; }
+  .muted { color: var(--muted); }
+  figure { margin: 0; } figure img { width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--line); display: block; }
+  figcaption { color: var(--muted); font-size: 14px; margin-top: 8px; }
+  table { border-collapse: collapse; width: 100%; max-width: 760px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  th, td { padding: 10px 14px; border-bottom: 1px solid var(--line); text-align: left; font-size: 15px; }
+  td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+  .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+  .steps .panel p { margin: 0; color: var(--muted); font-size: 15px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; } @media (max-width: 900px) { .two { grid-template-columns: 1fr; } }
+  footer { padding: 28px 0 48px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">A Hyper Elements template · Template Challenge 2026</p>
+    <h1>Any Brand</h1>
+    <p class="lede">A white-label order receipt that survives any customer's brand. A platform's customer gives one colour, a logo of any shape and a language; Any Brand derives everything else so every word stays readable, then proves it against 1,000 generated brands.</p>
+    <div class="stats">
+      <div class="stat"><b>1,000</b><span>generated brands, 8 languages</span></div>
+      <div class="stat bad"><b>{{NAIVE_PCT}}</b><span>fail with naive white-label</span></div>
+      <div class="stat ok"><b>0</b><span>fail with Any Brand</span></div>
+    </div>
+    <div class="links">
+      <a class="btn primary" href="#try">Try your brand</a>
+      <a class="btn" href="https://github.com/Failureguy94/any-brand">Source on GitHub</a>
+    </div>
+  </div>
+</header>
+
+<section id="try">
+  <div class="wrap">
+    <h2>Try your brand</h2>
+    <p class="sub">Everything below runs in your browser: Hyper Elements renders and validates the real templates as you type. Pick a pale colour to see the usual approach get refused.</p>
+    <div class="play">
+      <div>
+        <div class="panel">
+          <h3>Your brand</h3>
+          <label for="name">Shop name</label>
+          <input id="name" type="text" value="Sunny Bakery" maxlength="60">
+          <label for="hex">Brand colour</label>
+          <div class="colorrow"><input id="color" type="color" value="#ffd400" aria-label="Pick a colour"><input id="hex" type="text" value="#ffd400" spellcheck="false" aria-label="Hex colour"></div>
+          <div id="presets" aria-label="Example colours"></div>
+          <label for="locale">Language</label>
+          <select id="locale"></select>
+          <label for="logo">Logo</label>
+          <select id="logo">
+            <option value="none">No logo (wordmark)</option>
+            <option value="1">Square mark</option>
+            <option value="2.5" selected>Wide, 2.5:1</option>
+            <option value="6">Very wide, 6:1</option>
+            <option value="0.6">Tall, 0.6:1</option>
+            <option value="generated" hidden>Generated</option>
+          </select>
+          <button id="surprise" class="btn" type="button">🎲 Surprise me: a random tenant from the fuzzer</button>
+        </div>
+        <div class="panel">
+          <h3>Naive white-label</h3>
+          <p class="muted" style="margin:0 0 10px;font-size:14px">Brand colour as given, white text on it, brand colour for links.</p>
+          <div id="naive"></div>
+        </div>
+        <div class="panel">
+          <h3>Any Brand</h3>
+          <div id="derived"></div>
+        </div>
+      </div>
+      <div class="viewer">
+        <div class="bar">
+          <strong>Receipt email</strong><span class="muted" id="dir"></span>
+          <span class="spacer"></span>
+          <button class="btn" type="button" data-width="640" aria-pressed="true">Desktop</button>
+          <button class="btn" type="button" data-width="375" aria-pressed="false">Phone</button>
+          <a class="btn" id="pdf" href="#" target="_blank" rel="noopener">Printable receipt ↗</a>
+        </div>
+        <div class="stage"><iframe id="frame" title="Rendered receipt email" sandbox="allow-same-origin"></iframe></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>The proof: 1,000 brands</h2>
+    <p class="sub">A seeded fuzzer generates tenants aimed at what breaks white-label templates: every hue, skewed to very pale and very dark; logos from tall to 6:1 or none; names from "Ox" to unbreakable German compounds; Arabic and Hebrew (right to left), Japanese, Hindi. Each email and PDF goes through Hyper Elements' <code>validate()</code>, plus an audit of every colour pair. It runs in CI on every push.</p>
+    {{REPORT_TABLE}}
+    <p class="muted" style="font-size:14px;margin-top:12px">The fuzzer also caught two bugs in my own colour logic before it shipped: links tuned against the white card but drawn on the tinted page, and mid-tones where neither white nor a soft near-black reached 4.5:1.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>12 tenants, one template</h2>
+    <p class="sub">Generated tenants covering every language and the extremes. Under each, what the naive approach would have shipped. The sheet itself is drawn by a Hyper Elements <code>Canvas</code>.</p>
+    <figure><img src="/contact-sheet.png" alt="The receipt email rendered for 12 different generated brands in 8 languages" width="1528" height="2000" loading="lazy"></figure>
+  </div>
+</section>
+
+<section>
+  <div class="wrap two">
+    <div>
+      <h2>How Hyper Elements does the work</h2>
+      <div class="steps" style="grid-template-columns:1fr">
+        <div class="panel"><h3><code>template()</code> per tenant</h3><p>The receipt is a template with typed fields (order number pattern, a name in any script, 1 to 12 lines, currency), made for each tenant: <code>receiptEmail(brand)</code>.</p></div>
+        <div class="panel"><h3>Lint rules on the rendered design</h3><p><code>contrast</code>, <code>text-size</code>, <code>lang</code>, <code>link-text</code>, <code>preview-text</code> and <code>layout/overflow</code> are required by the template. Every naive failure is caught by Hyper Elements' own contrast rule.</p></div>
+        <div class="panel"><h3>Links stay on the tenant's domain</h3><p><code>rules.links.domains</code> refuses any link off the tenant's own domain.</p></div>
+        <div class="panel"><h3>Email, PDF, image, Outlook</h3><p><code>Email</code> and <code>Document</code> roots from the same fields, with <code>dir</code> and <code>lang</code>; the email client emulator checks Outlook, Gmail and Apple Mail; <code>renderImage()</code> draws the contact sheet.</p></div>
+      </div>
+    </div>
+    <figure><img src="/outlook-rtl.png" alt="The Arabic receipt email as classic Outlook draws it" width="860" height="1128" loading="lazy"><figcaption>The Arabic tenant in classic Outlook, drawn by the Hyper Elements email client emulator. The pale mint button gets an outline automatically (WCAG 1.4.11).</figcaption></figure>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Built with <a href="https://github.com/hyper-elements/hyper-elements">Hyper Elements</a> · <a href="https://github.com/Failureguy94/any-brand">Source and README</a> · MIT</div>
+</footer>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

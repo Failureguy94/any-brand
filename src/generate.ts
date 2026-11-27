@@ -75,7 +75,7 @@ const ADDRESS: Record<Locale, string> = {
 const PAYMENTS = ["Visa ending 4242", "Mastercard •••• 4444", "PayPal", "UPI", "Apple Pay"];
 
 /** A logo of a given shape, drawn as an SVG data URI: no network, no font. */
-function logo(r: R, color: string, ratio: number, alt: string) {
+export function logo(r: R, color: string, ratio: number, alt: string) {
   const h = 120, w = Math.round(h * ratio);
   const mark = pick(r, ["circle", "square", "bars"]);
   const shape =
