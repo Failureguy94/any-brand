@@ -1,0 +1,15 @@
+[
+  {
+    "code": "email/html-css",
+    "severity": "info",
+    "message": "This email may have an @media in a <style>: the client applies no media query, and phones get the desktop layout",
+    "clients": [
+      "outlook"
+    ],
+    "fix": "make the desktop layout read on a phone too: a fluid width, columns that wrap",
+    "see": "https://www.caniemail.com/features/css-at-media/",
+    "path": "html",
+    "line": 1,
+    "excerpt": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional //EN\" \"http://www.w3.o"
+  }
+]

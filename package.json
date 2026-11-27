@@ -1,0 +1,34 @@
+{
+  "name": "any-brand",
+  "version": "1.0.0",
+  "description": "A white-label receipt template that survives any customer's brand, proven against 1,000 of them. Built with Hyper Elements.",
+  "scripts": {
+    "fuzz": "tsx src/fuzz.tsx",
+    "typecheck": "tsc -p .",
+    "showcase": "tsx src/showcase.tsx",
+    "try": "tsx src/try.tsx"
+  },
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@hyper-elements/email-clients": "^0.5.3",
+    "@hyper-elements/lint": "^0.1.11",
+    "@hyper-elements/react": "^0.5.2",
+    "@resvg/resvg-js": "^2.6.2",
+    "playwright-core": "^1.65.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "satori": "^0.33.5"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

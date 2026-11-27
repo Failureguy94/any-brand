@@ -1,0 +1,44 @@
+[Grün]
+
+VIELEN DANK FÜR IHRE BESTELLUNG, JÜRGEN WEISS
+
+Wir haben Ihre Zahlung erhalten. Hier ist Ihre Quittung.
+
+Bestellung
+
+A-1016
+
+Aufgegeben
+
+22. Mai 2026
+
+Artikel | Preis
+Kaffeevollautomatenreinigungstabletten | 141,00 €
+Holzschneidebrett aus Eiche | 133,00 €
+Roggenbrot × 3 | 530,00 €
+Holzschneidebrett aus Eiche | 161,00 €
+Roggenbrot | 171,00 €
+Zwischensumme | 1.136,00 €
+Versandkosten | 14,00 €
+Mehrwertsteuer | 91,00 €
+Gesamtbetrag | 1.241,00 €
+
+Bezahlt mit
+
+Apple Pay
+
+Lieferadresse
+
+Line one of the address
+
+Postcode and city
+
+Bestellung ansehen (https://tenant-16.example/orders/A-1016)
+
+---
+
+Fragen zu Ihrer Bestellung? Antworten Sie einfach auf diese E-Mail. tenant-16.example/help (https://tenant-16.example/help)
+
+Sie erhalten diese Quittung, weil Sie bei Grün bestellt haben.
+
+Grün · Hauptstraße 12, 10115 Berlin

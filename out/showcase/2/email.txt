@@ -1,0 +1,37 @@
+Sol
+
+GRACIAS POR TU PEDIDO, JOSÉ NÚÑEZ
+
+Hemos recibido tu pago. Aquí tienes tu recibo.
+
+Pedido
+
+A-1002
+
+Realizado
+
+19 de julio de 2026
+
+Artículo | Precio
+Juego de platos de cerámica pintados a mano | 111,00 €
+Taza | 181,00 €
+Juego de platos de cerámica pintados a mano | 189,00 €
+Aceite de oliva virgen extra | 195,00 €
+Taza × 5 | 1135,00 €
+Subtotal | 1811,00 €
+Impuestos | 145,00 €
+Total pagado | 1956,00 €
+
+Pagado con
+
+Mastercard •••• 4444
+
+Ver tu pedido (https://tenant-2.example/orders/A-1002)
+
+---
+
+¿Preguntas sobre tu pedido? Responde a este correo. tenant-2.example/help (https://tenant-2.example/help)
+
+Recibes este recibo porque hiciste un pedido en Sol.
+
+Sol · Calle Mayor 5, 28013 Madrid

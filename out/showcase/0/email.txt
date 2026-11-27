@@ -1,0 +1,40 @@
+[Brûlerie de l'Île-de-France]
+
+MERCI POUR VOTRE COMMANDE, ZOË LEFÈVRE
+
+Nous avons bien reçu votre paiement. Voici votre reçu.
+
+Commande
+
+A-1000
+
+Passée le
+
+14 avril 2026
+
+Article | Prix
+Tablette noire 70 % | 83,00 €
+Tablette noire 70 % | 45,00 €
+Sous-total | 128,00 €
+Livraison | 7,00 €
+Total payé | 135,00 €
+
+Payé avec
+
+Mastercard •••• 4444
+
+Livraison à
+
+Line one of the address
+
+Postcode and city
+
+Voir votre commande (https://tenant-0.example/orders/A-1000)
+
+---
+
+Une question sur votre commande ? Répondez à cet e-mail. tenant-0.example/help (https://tenant-0.example/help)
+
+Vous recevez ce reçu car vous avez passé commande chez Brûlerie de l'Île-de-France.
+
+Brûlerie de l'Île-de-France · 8 rue de Rivoli, 75004 Paris

@@ -1,0 +1,39 @@
+[Harbor Supply Co.]
+
+THANKS FOR YOUR ORDER, ADA LOVELACE
+
+We've received your payment. Here's your receipt.
+
+Order
+
+A-1001
+
+Placed
+
+November 2, 2026
+
+Item | Price
+Linen shirt, sand, M | $179.00
+Subtotal | $179.00
+Shipping | $11.00
+Total paid | $190.00
+
+Paid with
+
+PayPal
+
+Shipping to
+
+Line one of the address
+
+Postcode and city
+
+View your order (https://tenant-1.example/orders/A-1001)
+
+---
+
+Questions about your order? Reply to this email. tenant-1.example/help (https://tenant-1.example/help)
+
+You're receiving this receipt because you placed an order with Harbor Supply Co..
+
+Harbor Supply Co. · 1 Main Street, Springfield

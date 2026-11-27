@@ -1,0 +1,16 @@
+name: brand-fuzz
+on: [push, pull_request]
+jobs:
+  fuzz:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci
+      - run: npm run typecheck
+      # 1,000 generated tenants × email + PDF through Hyper Elements' validate(). Fails if any derived brand fails.
+      - run: npm run fuzz
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: fuzz-report, path: out/fuzz/ }
