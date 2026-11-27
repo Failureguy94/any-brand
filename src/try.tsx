@@ -10,7 +10,7 @@ import { render, validate } from "@hyper-elements/react";
 import { deriveBrand, naiveBrand, type RawBrand } from "./brand";
 import { contrast } from "./color";
 import type { Locale } from "./copy";
-import { sampleReceipt } from "./fields";
+import { sampleOrder } from "./samples";
 import { launch } from "./browser";
 import { receiptEmail } from "./templates/receipt-email";
 import { receiptPdf } from "./templates/receipt-pdf";
@@ -33,7 +33,7 @@ if (logoPath) {
   logo = { src: `data:image/${type};base64,${bytes.toString("base64")}`, width: w!, height: h!, alt: name };
 }
 const raw: RawBrand = { name, color, locale, domain, address: arg("address") ?? "1 Main Street", logo };
-const receipt = { ...sampleReceipt, orderLink: `https://${domain}/orders/A-10482` };
+const receipt = sampleOrder(locale, domain);
 
 const NaiveEmail = receiptEmail(naiveBrand(raw)) as any;
 const naive = validate(<NaiveEmail {...receipt} />).diagnostics.filter((d) => d.severity === "error");

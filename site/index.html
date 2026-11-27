@@ -48,7 +48,6 @@
   .colorrow input[type=color] { width: 46px; height: 40px; padding: 2px; border: 1px solid #d0d5dd; border-radius: 8px; background: #fff; }
   #presets { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
   .preset { width: 26px; height: 26px; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 0 1px #d0d5dd; cursor: pointer; }
-  #surprise { width: 100%; justify-content: center; margin-top: 16px; }
   .verdict { margin: 0 0 10px; padding: 8px 10px; border-radius: 8px; font-weight: 700; font-size: 14px; }
   .verdict.ok { color: var(--ok); background: var(--ok-bg); } .verdict.bad { color: var(--bad); background: var(--bad-bg); }
   .diags { margin: 0 0 10px; padding-left: 18px; font-size: 13px; color: var(--bad); }
@@ -61,8 +60,7 @@
   .viewer { background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
   .bar { display: flex; gap: 8px; align-items: center; padding: 10px 12px; border-bottom: 1px solid var(--line); flex-wrap: wrap; font-size: 14px; }
   .bar .spacer { flex: 1; }
-  .bar button[aria-pressed=true] { background: var(--fg); color: #fff; border-color: var(--fg); }
-  .bar .btn { padding: 6px 12px; font-size: 14px; }
+    .bar .btn { padding: 6px 12px; font-size: 14px; }
   .stage { background: #eef0f3; display: flex; justify-content: center; padding: 16px; overflow: auto; }
   #frame { width: 640px; max-width: 100%; height: 1100px; border: 0; background: #fff; border-radius: 8px; box-shadow: 0 1px 3px #0002; transition: width .2s; }
   .muted { color: var(--muted); }
@@ -74,6 +72,36 @@
   .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
   .steps .panel p { margin: 0; color: var(--muted); font-size: 15px; }
   .two { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; } @media (max-width: 900px) { .two { grid-template-columns: 1fr; } }
+  .btn.ghost { width: 100%; justify-content: center; margin-top: 8px; border-style: dashed; }
+  .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
+  .row2 .btn { justify-content: center; }
+  .hint { font-size: 13px; color: var(--muted); margin: 10px 0 0; }
+  .play > * { min-width: 0; }
+  .glance { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px; }
+  .glance-card { border-radius: 10px; padding: 10px; border: 1px solid var(--line); }
+  .glance-tag { display: block; font-size: 12px; font-weight: 700; color: var(--muted); margin-bottom: 8px; }
+  .glance-inner { background: #fff; border-radius: 8px; padding: 12px 10px; display: grid; gap: 10px; justify-items: start; }
+  .glance-btn { max-width: 100%; padding: 7px 12px; border-radius: 6px; font-size: 13px; font-weight: 600; border: 2px solid; }
+  .glance-link { font-size: 13px; text-decoration: underline; }
+  .tabs { display: flex; gap: 2px; padding: 8px 8px 0; border-bottom: 1px solid var(--line); overflow-x: auto; }
+  .tabs [role=tab] { font: inherit; font-weight: 600; font-size: 14px; padding: 9px 14px; border: 0; background: none; color: var(--muted); border-bottom: 2px solid transparent; cursor: pointer; white-space: nowrap; }
+  .tabs [role=tab][aria-selected=true] { color: var(--fg); border-bottom-color: var(--fg); }
+  .seg { display: inline-flex; gap: 6px; flex-wrap: wrap; }
+  .seg [aria-pressed=true] { background: var(--fg); color: #fff; border-color: var(--fg); }
+  .actions { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; padding: 12px; border-top: 1px solid var(--line); font-size: 14px; }
+  .actions .btn { padding: 7px 12px; font-size: 14px; }
+  #pdfframe { width: 794px; max-width: 100%; height: 1123px; border: 0; background: #fff; box-shadow: 0 1px 3px #0002; }
+  .code { margin: 0; padding: 16px; background: #0b1020; color: #e4e7ec; font-size: 13px; line-height: 1.5; overflow: auto; max-height: 720px; white-space: pre-wrap; word-break: break-word; }
+  .mapwrap { overflow-x: auto; padding-bottom: 4px; }
+  .map { display: grid; gap: 3px; min-width: 640px; }
+  .cell { aspect-ratio: 1; border: 0; border-radius: 4px; cursor: pointer; position: relative; padding: 0; }
+  .cell:hover, .cell:focus-visible { outline: 3px solid var(--fg); outline-offset: 1px; z-index: 1; }
+  .map[data-mode=naive] .cell.fail::after { content: ""; position: absolute; inset: 0; border-radius: 4px;
+    background: linear-gradient(to top right, transparent calc(50% - 1.5px), #b42318 calc(50% - 1.5px), #b42318 calc(50% + 1.5px), transparent calc(50% + 1.5px)); }
+  .map[data-mode=naive] .cell.fail { opacity: .55; }
+  .bad-t { color: var(--bad); } .ok-t { color: var(--ok); }
+  #toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 20px); background: var(--fg); color: #fff; padding: 10px 16px; border-radius: 10px; font-size: 14px; opacity: 0; pointer-events: none; transition: .2s; z-index: 10; }
+  #toast.show { opacity: 1; transform: translate(-50%, 0); }
   footer { padding: 28px 0 48px; color: var(--muted); font-size: 14px; }
 </style>
 </head>
@@ -98,7 +126,7 @@
 <section id="try">
   <div class="wrap">
     <h2>Try your brand</h2>
-    <p class="sub">Everything below runs in your browser: Hyper Elements renders and validates the real templates as you type. Pick a pale colour to see the usual approach get refused.</p>
+    <p class="sub">Everything below runs in your browser: Hyper Elements renders and validates the real templates as you type. Pick a pale colour to see the usual approach get refused, switch to Arabic or Hebrew to see the layout mirror, or upload your own logo.</p>
     <div class="play">
       <div>
         <div class="panel">
@@ -117,9 +145,20 @@
             <option value="2.5" selected>Wide, 2.5:1</option>
             <option value="6">Very wide, 6:1</option>
             <option value="0.6">Tall, 0.6:1</option>
-            <option value="generated" hidden>Generated</option>
+            <option value="generated" hidden>Generated by the fuzzer</option>
+            <option value="uploaded" hidden>Your logo</option>
           </select>
-          <button id="surprise" class="btn" type="button">🎲 Surprise me: a random tenant from the fuzzer</button>
+          <button id="upload" class="btn ghost" type="button">⬆ Upload your logo (PNG, JPG or SVG)</button>
+          <input id="logofile" type="file" accept="image/png,image/jpeg,image/svg+xml" hidden>
+          <div class="row2">
+            <button id="surprise" class="btn" type="button">🎲 Surprise me</button>
+            <button id="share" class="btn" type="button">🔗 Copy link</button>
+          </div>
+          <p class="hint">Surprise me loads a random tenant from the fuzzer. The link keeps your colour, language, name and logo shape.</p>
+        </div>
+        <div class="panel">
+          <h3>At a glance</h3>
+          <div id="glance" class="glance"></div>
         </div>
         <div class="panel">
           <h3>Naive white-label</h3>
@@ -132,14 +171,41 @@
         </div>
       </div>
       <div class="viewer">
-        <div class="bar">
-          <strong>Receipt email</strong><span class="muted" id="dir"></span>
-          <span class="spacer"></span>
-          <button class="btn" type="button" data-width="640" aria-pressed="true">Desktop</button>
-          <button class="btn" type="button" data-width="375" aria-pressed="false">Phone</button>
-          <a class="btn" id="pdf" href="#" target="_blank" rel="noopener">Printable receipt ↗</a>
+        <div class="tabs" role="tablist" aria-label="Output">
+          <button role="tab" id="tab-email" aria-selected="true" aria-controls="p-email">Email</button>
+          <button role="tab" id="tab-text" aria-selected="false" aria-controls="p-text" tabindex="-1">Plain text</button>
+          <button role="tab" id="tab-pdf" aria-selected="false" aria-controls="p-pdf" tabindex="-1">PDF</button>
+          <button role="tab" id="tab-theme" aria-selected="false" aria-controls="p-theme" tabindex="-1">Theme</button>
+          <button role="tab" id="tab-code" aria-selected="false" aria-controls="p-code" tabindex="-1">Use it</button>
         </div>
-        <div class="stage"><iframe id="frame" title="Rendered receipt email" sandbox="allow-same-origin"></iframe></div>
+        <div class="bar">
+          <span class="muted" id="dir"></span>
+          <span class="spacer"></span>
+          <span id="widths" class="seg">
+            <button class="btn" type="button" data-width="640" aria-pressed="true">Desktop</button>
+            <button class="btn" type="button" data-width="375" aria-pressed="false">Phone</button>
+          </span>
+        </div>
+        <div id="p-email" role="tabpanel" aria-labelledby="tab-email">
+          <div class="stage"><iframe id="frame" title="Rendered receipt email" sandbox="allow-same-origin"></iframe></div>
+          <div class="actions"><button id="dl-html" class="btn" type="button">⬇ Email HTML</button><span class="muted">Email-safe HTML from Hyper Elements: tables, inlined styles, Outlook conditionals.</span></div>
+        </div>
+        <div id="p-text" role="tabpanel" aria-labelledby="tab-text" hidden>
+          <pre id="text" class="code"></pre>
+          <div class="actions"><button id="dl-txt" class="btn" type="button">⬇ Plain text</button><span class="muted">The plain-text part of the email, written by the same render().</span></div>
+        </div>
+        <div id="p-pdf" role="tabpanel" aria-labelledby="tab-pdf" hidden>
+          <div class="stage"><iframe id="pdfframe" title="Printable receipt" sandbox="allow-same-origin"></iframe></div>
+          <div class="actions"><button id="print" class="btn" type="button">🖨 Print or save as PDF</button><span class="muted">A <code>Document</code> root, A4, same fields and theme as the email.</span></div>
+        </div>
+        <div id="p-theme" role="tabpanel" aria-labelledby="tab-theme" hidden>
+          <pre id="theme" class="code"></pre>
+          <div class="actions"><button id="copy-theme" class="btn" type="button">Copy theme JSON</button><span class="muted">What <code>deriveBrand()</code> made from your one colour.</span></div>
+        </div>
+        <div id="p-code" role="tabpanel" aria-labelledby="tab-code" hidden>
+          <pre id="code" class="code"></pre>
+          <div class="actions"><button id="copy-code" class="btn" type="button">Copy code</button><a class="btn" href="https://github.com/Failureguy94/any-brand#run-it">Run it locally ↗</a></div>
+        </div>
       </div>
     </div>
   </div>
@@ -151,6 +217,19 @@
     <p class="sub">A seeded fuzzer generates tenants aimed at what breaks white-label templates: every hue, skewed to very pale and very dark; logos from tall to 6:1 or none; names from "Ox" to unbreakable German compounds; Arabic and Hebrew (right to left), Japanese, Hindi. Each email and PDF goes through Hyper Elements' <code>validate()</code>, plus an audit of every colour pair. It runs in CI on every push.</p>
     {{REPORT_TABLE}}
     <p class="muted" style="font-size:14px;margin-top:12px">The fuzzer also caught two bugs in my own colour logic before it shipped: links tuned against the white card but drawn on the tinted page, and mid-tones where neither white nor a soft near-black reached 4.5:1.</p>
+  </div>
+</section>
+
+<section id="map-section">
+  <div class="wrap">
+    <h2>The colour map</h2>
+    <p class="sub"><span id="map-count"></span> brand colours (24 hues × 12 lightness steps), each checked with Hyper Elements' <code>validate()</code> when this page was built. Switch between the two approaches, and click any colour to try it above.</p>
+    <div class="seg" style="margin-bottom:12px">
+      <button class="btn" type="button" data-mode="naive" aria-pressed="true">Naive white-label</button>
+      <button class="btn" type="button" data-mode="anybrand" aria-pressed="false">Any Brand</button>
+    </div>
+    <div class="mapwrap"><div id="map" class="map"></div></div>
+    <p id="map-caption" class="muted" style="margin-top:10px"></p>
   </div>
 </section>
 
@@ -180,6 +259,8 @@
 <footer>
   <div class="wrap">Built with <a href="https://github.com/hyper-elements/hyper-elements">Hyper Elements</a> · <a href="https://github.com/Failureguy94/any-brand">Source and README</a> · MIT</div>
 </footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>window.COLORMAP = {{COLORMAP}};</script>
 <script type="module" src="/app.js"></script>
 </body>
 </html>

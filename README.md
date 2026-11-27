@@ -2,7 +2,12 @@
 
 **A white-label receipt template that survives any customer's brand. Proven against 1,000 of them.**
 
-**Live playground: [any-brand.vercel.app](https://any-brand.vercel.app).** Pick any colour, language and logo shape, and Hyper Elements renders and validates the receipt in your browser, next to what the naive approach gets refused for.
+**Live playground: [any-brand.vercel.app](https://any-brand.vercel.app).** Hyper Elements renders and validates the receipt in your browser as you type, with no server:
+
+- Pick any colour, one of 8 languages, a logo shape, or **upload your own logo**, and see what the naive approach gets refused for, side by side with what Any Brand derives.
+- Tabs for the **email** (desktop and phone), **plain text**, **printable PDF**, the derived **theme** JSON, and the **code** to use it, with downloads.
+- **Surprise me** loads a random tenant from the fuzzer, and **Copy link** shares your exact brand.
+- A **colour map** of 288 brand colours, checked with `validate()` at build time: the naive approach fails 181, Any Brand 0. Click any one to try it.
 
 If you run a platform (a shop builder, a booking tool, a CRM), you send emails on behalf of thousands of customers, each in their own brand. They pick the colour, upload the logo and choose the language. Then one picks yellow, and white button text becomes unreadable. Another uploads a 6:1 logo, writes in Arabic, or has a 40-character company name.
 

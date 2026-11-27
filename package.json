@@ -7,7 +7,7 @@
     "typecheck": "tsc -p .",
     "showcase": "tsx src/showcase.tsx",
     "try": "tsx src/try.tsx",
-    "site": "node site/build.mjs"
+    "site": "tsx site/build.tsx"
   },
   "license": "MIT",
   "type": "module",
