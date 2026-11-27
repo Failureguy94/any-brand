@@ -2,6 +2,8 @@
 
 **A white-label receipt template that survives any customer's brand. Proven against 1,000 of them.**
 
+**Live playground: [any-brand.vercel.app](https://any-brand.vercel.app).** Pick any colour, language and logo shape, and Hyper Elements renders and validates the receipt in your browser, next to what the naive approach gets refused for.
+
 If you run a platform (a shop builder, a booking tool, a CRM), you send emails on behalf of thousands of customers, each in their own brand. They pick the colour, upload the logo and choose the language. Then one picks yellow, and white button text becomes unreadable. Another uploads a 6:1 logo, writes in Arabic, or has a 40-character company name.
 
 Any Brand is a [Hyper Elements](https://github.com/hyper-elements/hyper-elements) template pack (an order receipt email and its PDF) built for exactly that. It takes a brand the way a customer gives it (a name, **one colour**, a logo of any shape, a language) and derives everything else so that every combination passes. Then it proves it: a fuzzer generates 1,000 random tenants and runs every design through Hyper Elements' checks.
@@ -80,6 +82,7 @@ npm run fuzz -- --brands 5000 --seed 42
 npm run showcase                  # 12 tenants → out/showcase/<id>/ (email, text, PDF, client previews) + docs/
 npm run try -- --name "Sunny Bakery" --color "#ffd400" --locale ar
 npm run typecheck
+npm run site                      # the playground → site/dist (deployed to Vercel from vercel.json)
 ```
 
 ### Try your own brand
@@ -124,6 +127,7 @@ src/generate.ts          seeded tenant generator
 src/fuzz.tsx             the proof, and CI (.github/workflows/fuzz.yml)
 src/showcase.tsx         12 tenants, email client previews, contact sheet
 src/try.tsx              your own brand
+site/                    the live playground: Hyper Elements bundled for the browser
 fonts/                   Noto Sans (SIL OFL), for the contact sheet
 ```
 
